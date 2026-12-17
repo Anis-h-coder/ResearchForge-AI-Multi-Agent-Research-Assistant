@@ -92,7 +92,7 @@ ResearchForge-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ResearchForge-AI.git
+git clone https://github.com/Anis-h-coder/ResearchForge-AI.git
 cd ResearchForge-AI
 ```
 
