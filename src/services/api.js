@@ -1,7 +1,8 @@
 
 // Centralized API client for ResearchForge AI.
 const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000"
+  import.meta.env.VITE_API_BASE_URL ||
+  "https://researchforge-ai-backend.onrender.com"
 ).replace(/\/$/, "");
 
 async function apiRequest(path, options = {}) {
