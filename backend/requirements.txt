@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+ollama
+httpx
+beautifulsoup4
+google-genai>=1.0.0
+groq>=0.11.0
